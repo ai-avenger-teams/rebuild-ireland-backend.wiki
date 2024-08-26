@@ -1,3 +1,3 @@
 ## Artificial Intelligence
 
-*   \[AI Ethics\](https://github.com/ai-avenger-teams/rebuild-ireland-backend/wiki/AI-Ethics#ai-ethics)
+*   [AI Ethics](https://github.com/ai-avenger-teams/rebuild-ireland-backend/wiki/AI-Ethics#ai-ethics)
